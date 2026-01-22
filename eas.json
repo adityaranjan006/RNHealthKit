@@ -1,0 +1,35 @@
+{
+  "cli": {
+    "version": ">= 16.10.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "development-appstore-connect": {
+      "developmentClient": true,
+      "distribution": "store",
+      "autoIncrement": true
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {},
+    "development-appstore-connect": {
+      "ios": {
+        "ascAppId": "6747213346",
+        "appleId": "robert@herber.me",
+        "ascApiKeyId": "HVBURM9NPC",
+        "appleTeamId": "34SE8X7Q58",
+        "ascApiKeyIssuerId": "69a6de78-2ea9-47e3-e053-5b8c7c11a4d1"
+      }
+    }
+  }
+}
